@@ -11,14 +11,14 @@ data:
   #DB_PASSWORD: "root"
   #DB_NAME: "cloud"
 #if mysql on RDS
-  DB_HOST: "microservices-rds.cq5y8w8o8afg.us-east-1.rds.amazonaws.com"
+  DB_HOST: "microservices-rds.cgvgqg82wkry.us-east-1.rds.amazonaws.com"
   DB_USER: "admin"
   DB_PASSWORD: "Cloud123"
   DB_NAME: "cloud"
 
   MAIL_SERVER: "smtp.gmail.com"
   MAIL_PORT: "587"
-  MAIL_USERNAME: "veerababu.narni232@gmail.com" 
-  MAIL_PASSWORD: "npsj kiqv speo anfn"
+  MAIL_USERNAME: "mayurtalan911@gmail.com" 
+  MAIL_PASSWORD: "toiq dqbr dgfn xlxc"
   MAIL_USE_TLS: "true"
   MAIL_USE_SSL: "false"
